@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zakhar Velikiy — Trainee .NET Developer</title>
+  <meta name="description" content="Portfolio of Zakhar Velikiy, .NET Developer from Vitebsk, Belarus. C#, ASP.NET Core, Entity Framework Core, PostgreSQL.">
+  <meta name="theme-color" content="#05070c">
+  <meta property="og:title" content="Zakhar Velikiy — Trainee .NET Developer">
+  <meta property="og:description" content="Portfolio of Zakhar Velikiy. C#, ASP.NET Core, Entity Framework Core, PostgreSQL.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/lenis.css">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>.loader{display:none}</style></noscript>
+</head>
+<body>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__top">
+      <span>Portfolio</span>
+      <span>Trainee .NET Developer</span>
+    </div>
+    <div class="loader__name">
+      <span class="loader__line"><span>ZAKHAR</span></span>
+      <span class="loader__line"><span>VELIKIY</span></span>
+    </div>
+    <div class="loader__bottom">
+      <span class="loader__label">Loading</span>
+      <span class="loader__count">000</span>
+    </div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__ring"></div>
+    <div class="cursor__dot"></div>
+  </div>
+
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a class="nav__logo" href="#top">ZV<span>.</span></a>
+    <ul class="nav__links">
+      <li><a class="nav__link" href="#about">About</a></li>
+      <li><a class="nav__link" href="#skills">Skills</a></li>
+      <li><a class="nav__link" href="#experience">Experience</a></li>
+      <li><a class="nav__link" href="#projects">Projects</a></li>
+      <li><a class="nav__link" href="#education">Education</a></li>
+    </ul>
+    <a class="nav__cta" href="#contact">Contact</a>
+  </nav>
+
+  <main>
+
+    <header class="hero" id="top">
+      <div class="hero__bg" aria-hidden="true">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero__grid"></div>
+        <div class="hero__glow hero__glow--a"></div>
+        <div class="hero__glow hero__glow--b"></div>
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="hero__kicker"><span class="dot"></span> Trainee .NET Developer</p>
+          <h1 class="hero__title" aria-label="Zakhar Velikiy">
+            <span class="hero__line"><span class="hero__word">Zakhar</span></span>
+            <span class="hero__line"><span class="hero__word hero__word--grad">Velikiy</span></span>
+          </h1>
+          <p class="hero__sub">Trainee .NET developer with a Bachelor's degree in Software Engineering. Focused on backend development.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects"><span>View projects</span></a>
+            <a class="btn btn--ghost" href="#contact"><span>Get in touch</span></a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__ring" aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <defs>
+                <path id="ringPath" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"></path>
+              </defs>
+              <text><textPath href="#ringPath" textLength="500" lengthAdjust="spacing">.NET DEVELOPER • VITEBSK, BELARUS • </textPath></text>
+            </svg>
+            <span class="hero__ring-core">C#</span>
+          </div>
+          <div class="hero__photo">
+            <img src="assets/zakhar.webp" width="712" height="1000" alt="Portrait of Zakhar Velikiy" fetchpriority="high">
+          </div>
+          <span class="hero__tag hero__tag--1" aria-hidden="true">C# / .NET</span>
+          <span class="hero__tag hero__tag--2" aria-hidden="true">ASP.NET Core</span>
+          <span class="hero__tag hero__tag--3" aria-hidden="true">PostgreSQL</span>
+        </div>
+      </div>
+
+      <div class="hero__foot">
+        <span class="hero__scroll"><span class="hero__scroll-line"></span>Scroll to explore</span>
+        <span class="hero__loc">Vitebsk, Belarus</span>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <div class="ticker__group">
+            <span>C#</span><i>✦</i><span>.NET</span><i>✦</i><span>ASP.NET Core</span><i>✦</i><span>Entity Framework Core</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>REST API</span><i>✦</i><span>React</span><i>✦</i><span>JavaScript</span><i>✦</i><span>SQL</span><i>✦</i><span>Git</span><i>✦</i><span>Docker</span><i>✦</i>
+          </div>
+          <div class="ticker__group">
+            <span>C#</span><i>✦</i><span>.NET</span><i>✦</i><span>ASP.NET Core</span><i>✦</i><span>Entity Framework Core</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>REST API</span><i>✦</i><span>React</span><i>✦</i><span>JavaScript</span><i>✦</i><span>SQL</span><i>✦</i><span>Git</span><i>✦</i><span>Docker</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="section about" id="about">
+      <div class="section__head">
+        <span class="section__num">01</span>
+        <h2 class="section__label">About</h2>
+        <span class="section__rule"></span>
+      </div>
+      <div class="about__grid">
+        <h3 class="about__statement" id="aboutText">
+          <em>Trainee .NET developer</em> with a Bachelor's degree in Software Engineering. Have practical experience developing personal projects using C# and .NET. Familiar with <em>ASP.NET Core</em>, <em>Entity Framework Core</em>, <em>PostgreSQL</em>, and REST API development. Interested in backend development and eager to improve technical skills through hands-on experience and teamwork.
+        </h3>
+        <aside class="about__facts">
+          <dl>
+            <div><dt>Location</dt><dd>Vitebsk, Belarus</dd></div>
+            <div><dt>Education</dt><dd>BSc, Software Engineering — PSU, 2025</dd></div>
+            <div><dt>Focus</dt><dd>Backend development</dd></div>
+            <div><dt>English</dt><dd>A2 — Elementary</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <div class="band" aria-hidden="true">
+      <div class="band__row band__row--a">
+        <div class="band__group">
+          <span>C#</span><span>.NET</span><span class="fill">ASP.NET Core</span><span>Entity Framework Core</span><span class="fill">PostgreSQL</span><span>REST API</span>
+        </div>
+        <div class="band__group">
+          <span>C#</span><span>.NET</span><span class="fill">ASP.NET Core</span><span>Entity Framework Core</span><span class="fill">PostgreSQL</span><span>REST API</span>
+        </div>
+      </div>
+      <div class="band__row band__row--b">
+        <div class="band__group">
+          <span class="fill">React</span><span>JavaScript</span><span class="fill">SQL</span><span>Git</span><span class="fill">GitHub</span><span class="fill">Docker</span>
+        </div>
+        <div class="band__group">
+          <span class="fill">React</span><span>JavaScript</span><span class="fill">SQL</span><span>Git</span><span class="fill">GitHub</span><span class="fill">Docker</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section skills" id="skills">
+      <div class="section__head">
+        <span class="section__num">02</span>
+        <h2 class="section__label">Skills</h2>
+        <span class="section__rule"></span>
+      </div>
+      <ul class="skills__list">
+        <li class="skill-row">
+          <span class="skill-row__num">01</span>
+          <span class="skill-row__cat">Backend</span>
+          <div class="skill-row__tags">
+            <span class="tag">C#</span>
+            <span class="tag">.NET</span>
+            <span class="tag">ASP.NET Core</span>
+            <span class="tag">Entity Framework Core</span>
+          </div>
+        </li>
+        <li class="skill-row">
+          <span class="skill-row__num">02</span>
+          <span class="skill-row__cat">Frontend</span>
+          <div class="skill-row__tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+          </div>
+        </li>
+        <li class="skill-row">
+          <span class="skill-row__num">03</span>
+          <span class="skill-row__cat">Databases</span>
+          <div class="skill-row__tags">
+            <span class="tag">SQL</span>
+            <span class="tag">PostgreSQL</span>
+          </div>
+        </li>
+        <li class="skill-row">
+          <span class="skill-row__num">04</span>
+          <span class="skill-row__cat">Tools</span>
+          <div class="skill-row__tags">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Docker</span>
+          </div>
+        </li>
+        <li class="skill-row">
+          <span class="skill-row__num">05</span>
+          <span class="skill-row__cat">English</span>
+          <div class="skill-row__tags">
+            <span class="tag">A2 — Elementary</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section exp" id="experience">
+      <div class="section__head">
+        <span class="section__num">03</span>
+        <h2 class="section__label">Experience</h2>
+        <span class="section__rule"></span>
+      </div>
+      <div class="exp__wrap">
+        <span class="exp__year" aria-hidden="true">2025</span>
+        <article class="exp-card">
+          <p class="exp-card__period">August 2025 — October 2025</p>
+          <h3 class="exp-card__role">System Engineer</h3>
+          <p class="exp-card__company"><a href="https://bzsp.by/" target="_blank" rel="noopener">BZSP <span aria-hidden="true">↗</span></a> · Baranovichi, Belarus</p>
+          <ul class="exp-card__list">
+            <li>Assisted with maintenance and troubleshooting of computer equipment.</li>
+            <li>Studied software solutions used in CNC machine operation and programming.</li>
+            <li>Helped maintain the organization's IT infrastructure.</li>
+            <li>Explored CNC equipment control principles and software integration.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section__head">
+        <span class="section__num">04</span>
+        <h2 class="section__label">Pet-projects</h2>
+        <span class="section__rule"></span>
+      </div>
+
+      <div class="projects__stack">
+
+        <article class="project" data-accent="mint">
+          <div class="project__card">
+            <div class="project__info">
+              <p class="project__meta"><span class="project__index">01</span> Personal project</p>
+              <h3 class="project__name">ShopMate</h3>
+              <p class="project__desc">A personal shopping list management application. Includes database interaction using Entity Framework Core and implementation of application business logic.</p>
+              <ul class="project__tags">
+                <li>C#</li><li>.NET 9</li><li>PostgreSQL</li><li>Entity Framework Core</li><li>Docker</li>
+              </ul>
+              <a class="project__link" href="https://github.com/kenshi-takahashi/ShopMate" target="_blank" rel="noopener">
+                View on GitHub <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <div class="project__visual" aria-hidden="true">
+              <span class="project__ghost">01</span>
+              <div class="project__orb"></div>
+              <div class="project__chips">
+                <span class="chip chip--1">.NET 9</span>
+                <span class="chip chip--2">EF Core</span>
+                <span class="chip chip--3">PostgreSQL</span>
+                <span class="chip chip--4">Docker</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-accent="violet">
+          <div class="project__card">
+            <div class="project__info">
+              <p class="project__meta"><span class="project__index">02</span> Team project · MODSEN</p>
+              <h3 class="project__name">OnlineShop</h3>
+              <p class="project__desc">A collaborative e-commerce project developed as part of my internship at MODSEN. Worked on the development of an online shopping application as part of a team.</p>
+              <ul class="project__tags">
+                <li>C#</li><li>ASP.NET Core</li><li>Entity Framework Core</li><li>SQL</li>
+              </ul>
+              <a class="project__link" href="https://github.com/kenshi-takahashi/OnlineShop/tree/develop" target="_blank" rel="noopener">
+                View on GitHub <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <div class="project__visual" aria-hidden="true">
+              <span class="project__ghost">02</span>
+              <div class="project__orb"></div>
+              <div class="project__chips">
+                <span class="chip chip--1">ASP.NET Core</span>
+                <span class="chip chip--2">EF Core</span>
+                <span class="chip chip--3">SQL</span>
+                <span class="chip chip--4">C#</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-accent="sky">
+          <div class="project__card">
+            <div class="project__info">
+              <p class="project__meta"><span class="project__index">03</span> REST API · Clean Architecture</p>
+              <h3 class="project__name">LibraryAPI</h3>
+              <p class="project__desc">A REST API project built using Clean Architecture principles. Organized into separate Domain, Application, Infrastructure, and WebAPI layers. Focused on separation of concerns and maintainable application structure.</p>
+              <ul class="project__tags">
+                <li>C#</li><li>ASP.NET Core Web API</li><li>Entity Framework Core</li>
+              </ul>
+              <a class="project__link" href="https://github.com/kenshi-takahashi/LibraryAPI/tree/dev" target="_blank" rel="noopener">
+                View on GitHub <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <div class="project__visual" aria-hidden="true">
+              <span class="project__ghost">03</span>
+              <div class="project__orb"></div>
+              <div class="project__chips">
+                <span class="chip chip--1">Domain</span>
+                <span class="chip chip--2">Application</span>
+                <span class="chip chip--3">Infrastructure</span>
+                <span class="chip chip--4">WebAPI</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section edu" id="education">
+      <div class="section__head">
+        <span class="section__num">05</span>
+        <h2 class="section__label">Education &amp; Certification</h2>
+        <span class="section__rule"></span>
+      </div>
+      <div class="edu__grid">
+        <article class="edu-card">
+          <div class="edu-card__top">
+            <span class="edu-card__tag">Education</span>
+            <span class="edu-card__date">June 2025</span>
+          </div>
+          <h3 class="edu-card__title">Bachelor of Science,<br>Software Engineering</h3>
+          <p class="edu-card__place">PSU · Polatsk, Belarus</p>
+          <span class="edu-card__ghost" aria-hidden="true">BSc</span>
+        </article>
+        <article class="edu-card">
+          <div class="edu-card__top">
+            <span class="edu-card__tag">Certification</span>
+            <span class="edu-card__date">November 2023</span>
+          </div>
+          <h3 class="edu-card__title">Modsen Hackathon</h3>
+          <p class="edu-card__place">Modsen</p>
+          <a class="project__link edu-card__link" href="https://www.modsen-software.com/certificate-found?certificateId=894846321" target="_blank" rel="noopener">
+            View certificate <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <span class="edu-card__ghost" aria-hidden="true">2023</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section__head">
+        <span class="section__num">06</span>
+        <h2 class="section__label">Contact</h2>
+        <span class="section__rule"></span>
+      </div>
+      <h2 class="contact__title" aria-label="Let's get in touch">
+        <span class="contact__line"><span>Let's</span></span>
+        <span class="contact__line contact__line--accent"><span>Get in touch</span></span>
+      </h2>
+      <a class="contact__mail magnetic" href="mailto:vialiki.zakhar@gmail.com">vialiki.zakhar@gmail.com <span aria-hidden="true">↗</span></a>
+      <div class="contact__grid">
+        <a class="contact-item" href="mailto:vialiki.zakhar@gmail.com">
+          <span class="contact-item__label">Email</span>
+          <span class="contact-item__value">vialiki.zakhar@gmail.com</span>
+        </a>
+        <a class="contact-item" href="tel:+375298094156">
+          <span class="contact-item__label">Phone</span>
+          <span class="contact-item__value">+375 29 809-4156</span>
+        </a>
+        <a class="contact-item" href="https://github.com/kenshi-takahashi" target="_blank" rel="noopener">
+          <span class="contact-item__label">GitHub</span>
+          <span class="contact-item__value">github.com/kenshi-takahashi</span>
+        </a>
+      </div>
+      <footer class="footer">
+        <span>© 2026 Zakhar Velikiy</span>
+        <span>Trainee .NET Developer</span>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </section>
+
+  </main>
+
+</body>
+</html>
