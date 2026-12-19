@@ -53,7 +53,14 @@
     gsap.set(chars, { yPercent: 112 });
     gsap.set(loader.querySelectorAll('.loader__top > *, .loader__bottom'), { opacity: 0 });
 
-    var tl = gsap.timeline();
+    var tl = gsap.timeline({
+      onComplete: function () {
+        loader.classList.add('is-done');
+        root.classList.remove('is-loading');
+        if (app.lenis) app.lenis.start();
+        if (app.hasGsap) ScrollTrigger.refresh();
+      }
+    });
 
     tl.to('.loader__top > *, .loader__bottom', { opacity: 1, duration: 0.5, stagger: 0.08, ease: 'power2.out' }, 0)
       .to(chars, { yPercent: 0, duration: 0.9, stagger: 0.035, ease: 'power4.out' }, 0.05)
