@@ -82,22 +82,24 @@
     });
   });
 
-  var cards = gsap.utils.toArray('.project__card');
-  cards.forEach(function (card, i) {
-    var nextProject = cards[i + 1] ? cards[i + 1].closest('.project') : null;
-    if (!nextProject) return;
-    gsap.to(card, {
-      scale: 0.93,
-      opacity: 0.45,
-      ease: 'none',
-      scrollTrigger: {
-        trigger: nextProject,
-        start: 'top 90%',
-        end: 'top 20%',
-        scrub: true
-      }
+  if (window.matchMedia('(min-width: 961px)').matches) {
+    var cards = gsap.utils.toArray('.project__card');
+    cards.forEach(function (card, i) {
+      var nextProject = cards[i + 1] ? cards[i + 1].closest('.project') : null;
+      if (!nextProject) return;
+      gsap.to(card, {
+        scale: 0.93,
+        opacity: 0.45,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: nextProject,
+          start: 'top 90%',
+          end: 'top 20%',
+          scrub: true
+        }
+      });
     });
-  });
+  }
 
   gsap.from('.edu-card', {
     y: 60, opacity: 0, duration: 1, stagger: 0.14,
