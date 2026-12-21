@@ -1154,6 +1154,20 @@ ul { padding: 0; list-style: none; }
   .contact__grid { grid-template-columns: 1fr; }
 }
 
+@media (min-width: 700px) and (max-width: 960px) and (orientation: landscape) {
+  .hero { justify-content: flex-end; padding-top: calc(var(--nav-h) + 36px); }
+  .hero__inner {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 12px;
+    padding: 18px 0 10px;
+  }
+  .hero__title { font-size: clamp(3.2rem, 9.2vw, 9.4rem); }
+  .hero__sub { max-width: 530px; }
+  .hero__visual { height: clamp(280px, max(68vh, 27vw), 560px); margin-top: 0; }
+  .hero__ring { right: -3%; top: 5%; width: clamp(96px, 13vw, 132px); }
+  .hero__foot { margin-top: 14px; }
+}
+
 @media (max-width: 560px) {
   :root { --nav-h: 66px; }
   .hero__kicker { font-size: 0.7rem; letter-spacing: 0.14em; }
