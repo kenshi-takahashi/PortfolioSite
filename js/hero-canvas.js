@@ -84,6 +84,11 @@
   }
 
   resize();
+  window.addEventListener('resize', function () {
+    resize();
+    if (app.reduce) draw();
+  });
+
   if (app.reduce) {
     draw();
   } else {
